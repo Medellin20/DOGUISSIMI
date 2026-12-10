@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy-950: #07111d;
+  --navy-900: #102542;
+  --navy-800: #193558;
+  --navy-700: #28527d;
+  --gold-600: #a8792e;
+  --gold-500: #c99a45;
+  --gold-300: #e4c27f;
+  --champagne-100: #f8f1e7;
+  --champagne-200: #f1dfc2;
+  --champagne-300: #dfc6a0;
+  --ink: #142033;
+  --muted: #8390a4;
+  --line: rgba(241, 223, 194, 0.17);
+}
+
+@layer base {
+  * {
+    @apply border-transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--navy-950);
+  }
+
+  body {
+    margin: 0;
+    background: var(--navy-950);
+    color: var(--champagne-100);
+    font-family: Arial, Helvetica, sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--gold-500);
+    color: var(--navy-950);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: -0.04em;
+  }
+
+  .eyebrow {
+    color: var(--gold-300);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-2deg); }
+  50% { transform: translate3d(0, -14px, 0) rotate(2deg); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
+.image-editorial {
+  filter: saturate(0.76) contrast(1.06);
+  transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1), filter 700ms ease;
+}
+
+.group:hover .image-editorial {
+  filter: saturate(1) contrast(1.02);
+  transform: scale(1.045);
+}
+
+.gold-line {
+  background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+}
+
+.hero-denim {
+  background-image:
+    linear-gradient(180deg, rgb(7 17 29 / 95%), rgb(7 17 29 / 86%) 44%, rgb(16 37 66 / 58%) 75%, rgb(7 17 29 / 94%)),
+    url('/denim-background.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-denim {
+    background-image:
+      linear-gradient(0deg, rgb(7 17 29 / 92%), transparent 40%, rgb(7 17 29 / 28%)),
+      linear-gradient(90deg, rgb(7 17 29 / 96%), rgb(7 17 29 / 87%) 45%, rgb(16 37 66 / 46%)),
+      url('/denim-background.jpg');
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
