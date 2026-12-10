@@ -26,19 +26,19 @@ const denimLooks = [
     title: 'Indigo essentiel',
     detail: 'Silhouette 01 · Denim brut',
     image: '/editorial/indigo-essentiel.webp',
-    alt: 'Silhouette mode contemporaine en denim bleu dans un studio',
+    alt: 'Mannequin assise en veste structurée et pantalon ample en denim indigo',
   },
   {
     title: 'Ligne de lumière',
     detail: 'Silhouette 02 · Denim sculpté',
     image: '/editorial/ligne-de-lumiere.webp',
-    alt: 'Modèle vêtue d’une silhouette mode contemporaine en studio',
+    alt: 'Mannequin en robe sculpturale en denim sous une lumière chaude',
   },
   {
     title: 'Bleu signature',
     detail: 'Silhouette 03 · Pièce manifeste',
     image: '/editorial/bleu-signature.webp',
-    alt: 'Silhouette en tenue denim avec une attitude éditoriale',
+    alt: 'Mannequin aux tresses sculpturales en ensemble denim sur fond bleu',
   },
 ];
 
@@ -164,9 +164,9 @@ export default function Home() {
             <a href="#denim" className="hero-look group" aria-label="Découvrir la collection Denim">
               <img
                 src="/editorial/bleu-signature.webp"
-                alt="Silhouette en denim bleu dans un studio"
-                width={1000}
-                height={758}
+                alt="Mannequin aux tresses sculpturales en ensemble denim sur fond bleu"
+                width={512}
+                height={512}
                 fetchPriority="high"
               />
               <span className="hero-look-caption">
@@ -243,7 +243,7 @@ export default function Home() {
 
             <div className="mt-9 grid gap-4 lg:mt-12 lg:grid-cols-[1.45fr_1fr]">
               <figure className="relative isolate aspect-[4/5] overflow-hidden rounded-2xl bg-[#102542] sm:aspect-[5/4]" aria-live="polite">
-                <img key={activeLook} className="look-image absolute inset-0 h-full w-full object-cover" src={denimLooks[activeLook].image} alt={denimLooks[activeLook].alt} loading="lazy" />
+                <img key={activeLook} className="look-image absolute inset-0 h-full w-full object-cover object-top" src={denimLooks[activeLook].image} alt={denimLooks[activeLook].alt} loading="lazy" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#07111d] via-transparent to-transparent" />
                 <figcaption className="absolute inset-x-0 bottom-0 p-5 text-[#f8f1e7] sm:p-8">
                   <div className="eyebrow">{denimLooks[activeLook].detail}</div>
@@ -268,7 +268,7 @@ export default function Home() {
                       aria-pressed={activeLook === index}
                       className="look-choice group flex min-w-0 items-center gap-3 rounded-xl border p-2 text-left transition-colors sm:gap-4"
                     >
-                      <img className="h-16 w-14 shrink-0 rounded-lg bg-[#102542] object-cover sm:h-20 sm:w-20" src={look.image} alt="" loading="lazy" />
+                      <img className="h-16 w-14 shrink-0 rounded-lg bg-[#102542] object-cover object-top sm:h-20 sm:w-20" src={look.image} alt="" loading="lazy" />
                       <span className="min-w-0 flex-1">
                         <span className="block text-[10px] font-bold tracking-[0.14em]">0{index + 1}</span>
                         <span className="font-display block text-xl leading-tight sm:text-2xl">{look.title}</span>
