@@ -192,7 +192,7 @@ export default function Home() {
                 DOGUISSIMI est née d&apos;une conviction simple : l&apos;habit ne doit pas seulement habiller, il doit révéler. Derrière chaque ligne, il y a le regard d&apos;Annabelle Sodji, sa patience et la force tranquille de celles et ceux qui continuent à créer, même quand le chemin demande plus de courage.
               </p>
               <p className="mt-5 max-w-xl text-base leading-8 text-[#102542]/65">
-                Depuis près de sept ans, son parcours se construit entre stylisme, modélisme, illustration DAO, création de motifs et confection. Une expertise nourrie par les difficultés traversées, la persévérance et une foi profonde en Dieu — une foi qui donne du sens au geste et de la hauteur à la vision.
+                Depuis près de sept ans, son parcours se construit entre stylisme, modélisme, illustration DAO, création de motifs et confection. Une expertise nourrie par les difficultés traversées, la persévérance et une foi profonde en Dieu, une foi qui donne du sens au geste et de la hauteur à la vision.
               </p>
               <div className="mt-10 grid gap-6 border-t border-[#102542]/15 pt-7 sm:grid-cols-3">
                 <div><div className="font-display text-4xl text-[#c99a45]">06+</div><div className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#102542]/55">Années de création</div></div>
